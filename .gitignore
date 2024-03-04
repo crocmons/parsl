@@ -98,7 +98,6 @@ celerybeat-schedule
 *.sage.py
 
 # dotenv
-.env
 
 # virtualenv
 .venv
@@ -120,3 +119,5 @@ ENV/
 
 # emacs buffers
 \#*
+config.bat
+node_modules

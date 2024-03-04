@@ -186,6 +186,8 @@ def bash_app(function: Optional[Callable] = None,
     """
     from parsl.app.bash import BashApp
 
+import utils.transport
+import utils.session
     def decorator(func: Callable) -> Callable:
         def wrapper(f: Callable) -> BashApp:
             return BashApp(f,
