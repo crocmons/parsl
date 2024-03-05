@@ -26,6 +26,8 @@ def cli_run():
     with app.app_context():
         db.create_all()
         from parsl.monitoring.visualization import views
+import utils.transport
+import utils.session
         views.dummy = False
         app.run(host=args.listen, port=args.port, debug=args.debug)
 
